@@ -1,7 +1,7 @@
 "use strict";
 
 const STORAGE_KEY = "zhangqing_gpt_ledger_v1";
-const PRODUCTS = ["GPT Plus", "5x", "20x", "GPT 接码"];
+const PRODUCTS = ["GPT Plus", "5x", "20x", "GPT 接码", "Gemini pro", "Gemini Ultra5x", "Gemini Ultra20x"];
 const EXPENSE_CATEGORIES = ["餐饮", "交通", "购物", "住房", "娱乐", "医疗", "学习", "人情往来", "其他"];
 const PERSONAL_INCOME_TYPES = ["补助", "劳务", "兼职", "经营收入"];
 const PAGE_META = {

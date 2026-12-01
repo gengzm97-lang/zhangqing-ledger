@@ -44,7 +44,7 @@
         const deadline = Date.now() + 45000;
         while (Date.now() < deadline) {
           const version = await workerVersion(navigator.serviceWorker.controller);
-          if (version >= 22) {
+          if (version >= 23) {
             const page = new URLSearchParams(location.search).get("page") === "expenses" ? "expenses" : "settings";
             status.textContent = "新版已准备好，正在打开账清…";
             location.replace("./?page=" + page + "&ui=" + version + (page === "settings" ? "#autoAccountingSettings" : ""));
